@@ -17,8 +17,7 @@ public class ModItems {
     public static final RegistryObject<Item> ALEXANDRITE =
             ITEMS.register("alexandrite", ()->new Item(new Item.Properties()
                     .useItemDescriptionPrefix().setId(
-                            ResourceKey.create(Registries.ITEM, ResourceLocation.parse(TutorialMod.MOD_ID+":alexandrite"))
-                    )
+                            generateItemKey("alexandrite"))
             ));
 
     public static void register(IEventBus eventBus){
