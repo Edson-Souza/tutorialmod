@@ -24,4 +24,10 @@ public class ModItems {
     public static void register(IEventBus eventBus){
         ITEMS.register(eventBus);
     }
+
+    private static ResourceKey<Item> generateItemKey(String name){
+        return ResourceKey.create(
+                Registries.ITEM, ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID, name)
+        );
+    }
 }
