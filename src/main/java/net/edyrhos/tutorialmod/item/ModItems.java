@@ -22,7 +22,7 @@ public class ModItems {
     public static final RegistryObject<Item> RAW_ALEXANDRITE =
             ITEMS.register("raw_alexandrite", ()->new Item(new Item.Properties()
                     .useItemDescriptionPrefix().setId(
-                            generateItemKey("alexandrite"))
+                            generateItemKey("raw_alexandrite"))
             ));
 
     public static void register(IEventBus eventBus){
